@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #0B0B0F;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+.calculator {
+    width: 350px;
+    padding: 25px;
+
+    background: #17171F;
+    border: 1px solid #30303A;
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.display {
+    height: 120px;
+    padding: 15px;
+
+    background: #0B0B0F;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#previousOperand {
+    color: #999999;
+    font-size: 16px;
+}
+
+#currentOperand {
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button {
+    background: white;
+    color: #111111;
+}
+
+button:nth-child(4n) {
+    background: #8B5CF6;
+    color: white;
+}
+
+button:nth-child(-n+3) {
+    background: #292532;
+    color: #B99BFF;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
